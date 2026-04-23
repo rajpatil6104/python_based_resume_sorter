@@ -1,0 +1,1 @@
+- Flask or Django,REST API development,PostgreSQL or MySQL,Docker (optional),AWS or cloud deployment (preferred)
